@@ -1,0 +1,6 @@
+product_id,name,category,price,stock,rating,manufacturer
+P001,Laptop Pro,Electronics,1299.99,50,4.5,TechCorp
+P002,Wireless Mouse,Electronics,29.99,200,4.2,TechCorp
+P003,Office Chair,Furniture,199.99,25,4.8,ComfortCo
+P004,Desk Lamp,Home,45.50,75,4.0,LightCo
+P005,Bluetooth Speaker,Electronics,89.99,100,4.3,AudioTech 
